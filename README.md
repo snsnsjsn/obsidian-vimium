@@ -1,35 +1,63 @@
-# Obsidian Vimium
+# Obsidian Vimium (Enhanced Version)
 
-Provides keyboard shortcuts for clicking buttons in Obsidian.
+Provides keyboard shortcuts for clicking buttons and navigating links in Obsidian.
 
-Inspired by [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en) extension for Chrome.
+This repository is an **enhanced fork** of the original [obsidian-vimium](https://github.com/snsnsjsn/obsidian-vimium). It introduces several critical improvements for power users who demand a seamless, all-keyboard workflow.
 
-## Features
+---
 
-- `Vimium: Show markers`: Show Vimium markers on clickable elements. Then press the respected keys for what element you want to click.
-- Edit what CSS selectors are used to query clickable elements.
-- Change font size of markers.
+## ✨ Why this version? (Enhanced Features)
 
-## Showcase
+While the original plugin provides basic marker functionality, this version addresses several pain points for Vim enthusiasts:
 
-![without markers](https://raw.githubusercontent.com/karstenpedersen/obsidian-vimium/master/screenshots/screenshot-before.png)
+*   **⚡ Mode-Independent Triggering**: Fixed the issue where Vimium could only be activated while in Vim's *Insert Mode*. Now, it responds instantly regardless of your current mode.
+*   **🌍 Global Link Jumping (Alt+F)**:
+    *   Introduced a global shortcut `Alt+F` to trigger markers.
+    *   Supports jumping to links **outside the editor**, including the **File Explorer (Sidebar)**, Tab headers, and other UI buttons.
+*   **🎯 Smarter Focus Management**: You no longer need to ensure your cursor is inside a note to start jumping. It works as long as the Obsidian window is active.
+*   **🔗 Deep Navigation**: Better support for clicking page links and UI elements simultaneously, significantly reducing mouse reliance.
 
-![with markers](https://raw.githubusercontent.com/karstenpedersen/obsidian-vimium/master/screenshots/screenshot-after.png)
+---
 
-## Installation
+## 🛠 Features (Original & New)
 
-### Obsidian
+- **Vimium: Show markers**: Press `Alt+F` (or your custom command) to overlay markers on clickable elements.
+- **Dynamic CSS Selectors**: Fully customizable CSS selectors to define what counts as a "clickable" element.
+- **Customizable UI**: Adjust the font size and styling of markers to fit your theme.
 
-1.  Open Settings.
-2.  Go to "Community Plugins".
-3.  Enable community plugins by pressing "Turn on community plugins".
-4.  Click "Browse" to browse available community plugins.
-5.  Search for "Vimium".
-6.  Click Install and enable the plugin.
-7.  Close the community plugins window.
+## 🚀 Installation & Usage
 
-## Version History
+### Method 1: Manual Installation (Recommended for this Fork)
+Since this version contains optimized logic in the `main.js`:
 
-### 1.0.0
+1.  Download `main.js`, `manifest.json`, and `styles.css` from this repository.
+2.  Go to your vault's plugin folder: `.obsidian/plugins/obsidian-vimium/`.
+3.  Replace the existing files with the downloaded ones.
+4.  Reload the plugin in Obsidian settings.
 
-- Add `Vimium: Show markers` command to show Vimium markers on clickable elements.
+### Method 2: Standard Installation
+1.  Search for "Vimium" in the Obsidian Community Plugins browser.
+2.  Install and enable it.
+3.  *Note: To get the "Enhanced" features, you must manually replace the `main.js` as described in Method 1.*
+
+---
+
+## 📖 Version History
+
+### 1.2.0-enhanced (Current)
+- **New**: Global `Alt+F` shortcut for link hints.
+- **Fix**: Removed Vim Insert Mode dependency.
+- **Improvement**: Extended marker support to File Explorer and sidebars.
+
+### 1.0.0 (Original)
+- Initial release with `Vimium: Show markers` command.
+
+---
+
+## 📝 Acknowledgments & License
+- Inspired by the [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en) Chrome extension.
+- Based on the original code by [snsnsjsn](https://github.com/snsnsjsn/obsidian-vimium) and [karstenpedersen](https://github.com/karstenpedersen/obsidian-vimium).
+- Distributed under the **MIT License**.
+
+---
+*Maintained by a Vim & Automation enthusiast. Designed to make Obsidian feel like a true extension of your keyboard.*
